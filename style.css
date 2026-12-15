@@ -1,0 +1,16 @@
+:root
+{
+    --main-color: #4a2c2a;
+    --secondary-color: #d94e67;
+    --bg-color: #FFFDF9;
+    --highlight-color: #E8B87D;
+    --text-color: #2b2b2b;
+
+    --main-font: Lato;
+    --heading-font: Playfair Display;
+
+    --radius: 8px;
+    --razmak: 20px;
+
+
+}
